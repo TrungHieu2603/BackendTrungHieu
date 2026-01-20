@@ -51,7 +51,8 @@ connectDB();
 
 // Cài đặt CORS
 const allowedOrigins = [
-    'http://localhost:3171',     
+    'http://localhost:3171',  
+    'https://shoptgdt.vercel.app'   
 ];
 
 app.use(cookieParser());

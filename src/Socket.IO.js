@@ -14,7 +14,7 @@ const onlineUsers = new Set();
 const initSocket = (server) => {
   io = new Server(server, {
     cors: {
-      origin: "http://localhost:3171",
+      origin: ["http://localhost:3171","https://shoptgdt.vercel.app"],
       methods: ["GET", "POST"],
       credentials: true,
     },
