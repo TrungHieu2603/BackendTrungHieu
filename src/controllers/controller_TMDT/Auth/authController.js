@@ -54,7 +54,7 @@ exports.registerTK = async (req, res) => {
     });
   } catch (error) {
     console.error("Lỗi đăng ký:", error);
-    res.status(500).json({ message: "Lỗi server" });
+    res.status(500).json({ message: "Tài Khoản hiện không có!" });
   }
 };
 
@@ -113,7 +113,7 @@ exports.loginTK = async (req, res) => {
     });
   } catch (error) {
     console.error("Lỗi đăng nhập:", error);
-    res.status(500).json({ message: "Lỗi server" });
+    res.status(500).json({ message: "Tài Khoản hiện không có!" });
   }
 };
 
@@ -143,7 +143,7 @@ exports.getMeTK = async (req, res) => {
     if (!user) return res.status(404).json({ message: "Không tìm thấy người dùng" });
     res.status(200).json(user);
   } catch (error) {
-    res.status(500).json({ message: "Lỗi server" });
+    res.status(500).json({ message: "Không có người dùng!" });
   }
 };
 
